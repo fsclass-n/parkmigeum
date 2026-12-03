@@ -91,7 +91,7 @@ python -m http.server 8000
 ## Content notes
 
 - 학사 졸업 연월 `2024. 02`는 사용자 요청에 따라 가정한 값입니다.
-- Homepick 소개 페이지(`https://fsclass-n.github.io/homepick/`)를 확인해 현재 구현 범위와 확장 로드맵을 구분해 반영했습니다.
+- 포트폴리오의 프로젝트(Aptpick, Nomadpick, Timepick)는 각 소개 페이지(`https://fsclass-n.github.io/{aptpick,nomadpick,timepick}/`)와 실제 서비스를 기준으로 작성했습니다.
 - 개인 사이트의 GitHub 소개는 `https://fsclass-n.github.io/parkmigeum/`으로 연결합니다.
 - About의 개발 역량 소개는 사용자 요청에 따라 작성한 가정 기반 자기소개입니다. 실제 경력에 맞춰 수정할 수 있습니다.
 - 프로젝트 기능·기술 설명은 실제 서비스와 공개 프로젝트 소개 페이지를 기준으로 작성했습니다.
